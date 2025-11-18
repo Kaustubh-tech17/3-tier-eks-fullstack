@@ -5,7 +5,7 @@ module "vpc" {
   name = "${var.cluster_name}-vpc"
   cidr = var.vpc_cidr
 
-  azs = [ "${var.region}a", "${var.region}b" ]
+  azs             = ["${var.region}a", "${var.region}b"]
   public_subnets  = var.public_subnets
   private_subnets = var.private_subnets
 

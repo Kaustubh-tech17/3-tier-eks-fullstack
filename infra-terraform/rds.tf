@@ -10,10 +10,10 @@ resource "aws_security_group" "rds_sg" {
   vpc_id = module.vpc.vpc_id
 
   ingress {
-    description = "MySQL from EKS worker nodes"
-    from_port   = 3306
-    to_port     = 3306
-    protocol    = "tcp"
+    description     = "MySQL from EKS worker nodes"
+    from_port       = 3306
+    to_port         = 3306
+    protocol        = "tcp"
     security_groups = [module.eks.worker_security_group_id]
   }
 
@@ -39,8 +39,8 @@ resource "aws_db_instance" "mysql" {
   db_subnet_group_name   = aws_db_subnet_group.rds.name
   vpc_security_group_ids = [aws_security_group.rds_sg.id]
 
-  skip_final_snapshot = true
-  publicly_accessible = false
+  skip_final_snapshot     = true
+  publicly_accessible     = false
   backup_retention_period = 7
 
   tags = { Name = "${var.cluster_name}-mysql" }
