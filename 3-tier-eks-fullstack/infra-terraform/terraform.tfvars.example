@@ -1,0 +1,4 @@
+region = "ap-south-1"
+aws_account_id = "<AWS_ACCOUNT_ID>"
+cluster_name = "3tier-eks"
+db_password = "SuperSecurePasswordHere!"

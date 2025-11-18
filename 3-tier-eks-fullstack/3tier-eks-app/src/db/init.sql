@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS demo;
+USE demo;
+
+CREATE TABLE IF NOT EXISTS demo_table (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  message VARCHAR(255) NOT NULL
+);
+
+INSERT INTO demo_table (message) VALUES ('Hello from AWS EKS 3-Tier App!');

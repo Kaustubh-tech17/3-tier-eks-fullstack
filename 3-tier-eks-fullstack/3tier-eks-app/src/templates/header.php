@@ -1,0 +1,2 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>3-Tier EKS App</title></head><body>

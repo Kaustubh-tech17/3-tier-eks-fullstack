@@ -1,0 +1,6 @@
+body { font-family: Arial, Helvetica, sans-serif; background:#f6f8fa; padding:30px; }
+.container { background:white; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.08); max-width:700px; margin:auto; }
+h1 { color:#222; }
+.message { color: #176f29; font-weight:600; margin-top:10px; }
+.error { color: #b00020; }
+.notice { color: #666; }
